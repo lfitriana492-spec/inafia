@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f8ff">
+  <meta name="description" content="Bayar tagihan internet dengan praktis, aman, dan transparan di NusaNet.">
+  <title>NusaNet — Tagihan Internet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="NusaNet beranda">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 18.5c2.6-2.7 6.2-4.1 11-4.1s8.4 1.4 11 4.1M9 22.5c1.7-1.6 4-2.4 7-2.4s5.3.8 7 2.4M13.2 26c.7-.5 1.6-.8 2.8-.8s2.1.3 2.8.8"/><circle cx="16" cy="10" r="2.1"/></svg></span>
+        <span class="brand-copy">nusa<span>net</span><small>INTERNET SERVICE</small></span>
+      </a>
+
+      <div class="nav-caption">MENU UTAMA</div>
+      <nav class="main-nav" aria-label="Menu utama">
+        <a class="nav-link active" href="#overview" data-nav="overview"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span>Ringkasan</a>
+        <a class="nav-link" href="#tagihan" data-nav="tagihan"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M6 3.8h12a1 1 0 0 1 1 1V21l-3.5-2-3.5 2-3.5-2L5 21V4.8a1 1 0 0 1 1-1Z"/><path d="M9 9h6M9 13h6"/></svg></span>Tagihan saya<span class="nav-count">1</span></a>
+        <a class="nav-link" href="#riwayat" data-nav="riwayat"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.7-6.2L3.5 8.5"/><path d="M3.5 3.5v5h5M12 7v5l3.2 2"/></svg></span>Riwayat transaksi</a>
+        <a class="nav-link" href="#bantuan" data-nav="bantuan"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><path d="M4 13v4a2 2 0 0 0 2 2h2v-6H6a2 2 0 0 0-2 2ZM20 13v4a2 2 0 0 1-2 2h-2v-6h2a2 2 0 0 1 2 2Z"/><path d="M16 20c-.7.7-1.8 1-3.5 1"/></svg></span>Pusat bantuan</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <strong>Butuh bantuan?</strong>
+          <p>Tim kami siap membantu Anda kapan saja.</p>
+          <a href="#bantuan">Hubungi kami <span>→</span></a>
+        </div>
+        <div class="sidebar-footer"><span class="status-dot"></span> Semua sistem berjalan normal</div>
+        <div class="sidebar-footer copyright">© 2025 NusaNet Indonesia</div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Buka menu"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <div class="breadcrumb"><span>Halaman</span><span class="crumb-separator">/</span><strong>Ringkasan</strong></div>
+        <div class="topbar-actions">
+          <button class="icon-button notification-button" aria-label="Notifikasi"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg><i></i></button>
+          <span class="topbar-divider"></span>
+          <button class="account-button" id="accountButton" aria-label="Buka akun pelanggan">
+            <span class="avatar">AP</span><span class="account-copy"><strong>Andi Pratama</strong><small>Pelanggan</small></span><svg class="chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="welcome-row">
+          <div><div class="eyebrow"><span class="eyebrow-dot"></span> SELAMAT DATANG KEMBALI</div><h1>Halo, Andi <span class="wave">✦</span></h1><p>Ini ringkasan layanan internet dan tagihan Anda.</p></div>
+          <div class="date-chip"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span id="todayDate">Rabu, 9 Desember 2026</span></div>
+        </section>
+
+        <section class="stats-grid" aria-label="Ringkasan akun">
+          <article class="stat-card">
+            <div class="stat-icon blue"><svg viewBox="0 0 24 24"><path d="M4 8.5A12 12 0 0 1 20 8.5M7 12a7.5 7.5 0 0 1 10 0M10 15.5a3 3 0 0 1 4 0M12 19h.01"/></svg></div>
+            <div class="stat-label">STATUS INTERNET</div><div class="stat-value status-value"><span class="status-dot"></span> Aktif</div><div class="stat-foot">Koneksi berjalan normal</div>
+            <span class="stat-decoration wifi-decoration">⌁</span>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon violet"><svg viewBox="0 0 24 24"><path d="M12 3v18M17 7H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H6"/></svg></div>
+            <div class="stat-label">TAGIHAN BULAN INI</div><div class="stat-value">Rp 385.000</div><div class="stat-foot">Jatuh tempo 15 Desember 2026</div>
+            <span class="stat-decoration">Rp</span>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon mint"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M4.2 6.2l2.1 2.1m11.4 7.4 2.1 2.1M3 12h3m12 0h3M4.2 17.8l2.1-2.1m11.4-7.4 2.1-2.1"/><circle cx="12" cy="12" r="5"/></svg></div>
+            <div class="stat-label">PAKET INTERNET</div><div class="stat-value">Nusa Fiber 100</div><div class="stat-foot">Kecepatan hingga 100 Mbps</div>
+            <span class="stat-decoration">100</span>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel bill-panel" id="tagihan">
+            <div class="section-heading">
+              <div><div class="section-kicker">TAGIHAN AKTIF</div><h2>Tagihan internet Anda</h2></div>
+              <span class="due-badge"><span></span> Belum dibayar</span>
+            </div>
+            <div class="invoice-card">
+              <div class="invoice-top">
+                <div><span class="invoice-label">TOTAL TAGIHAN</span><div class="invoice-amount">Rp 385.000<span>,00</span></div></div>
+                <div class="invoice-logo"><span class="invoice-logo-mark">N</span><span>Nusa<span>Net</span></span></div>
+              </div>
+              <div class="invoice-rule"></div>
+              <div class="invoice-details">
+                <div><span>Periode tagihan</span><strong>Desember 2026</strong></div>
+                <div><span>Nomor invoice</span><strong>NN/INV/2026/12/08421</strong></div>
+                <div><span>Jatuh tempo</span><strong class="due-date">15 Desember 2026</strong></div>
+              </div>
+              <button class="primary-button pay-button" id="payButton">Bayar tagihan sekarang <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+              <div class="secure-note"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></svg>Pembayaran aman dan terenkripsi</div>
+            </div>
+          </article>
+
+          <article class="panel customer-panel" id="identitas">
+            <div class="section-heading">
+              <div><div class="section-kicker">PROFIL LAYANAN</div><h2>Identitas pelanggan</h2></div>
+              <button class="more-button" id="editProfileButton" aria-label="Edit profil">•••</button>
+            </div>
+            <div class="customer-profile"><div class="profile-avatar">AP<span class="online-indicator"></span></div><div><h3>Andi Pratama</h3><span class="member-since">Pelanggan sejak Maret 2023</span></div></div>
+            <div class="customer-details">
+              <div><span class="detail-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h.01M11 10h6M7 14h10"/></svg></span><span>ID Pelanggan</span><strong>NN-2023-08421 <button class="copy-button" id="copyId" aria-label="Salin ID pelanggan"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></button></strong></div>
+              <div><span class="detail-icon"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>Alamat instalasi</span><strong>Jl. Melati Indah No. 28, Bandung</strong></div>
+              <div><span class="detail-icon"><svg viewBox="0 0 24 24"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 10.2 18a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.9 3.2 2 2 0 0 1 3.9 1h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L7 9.2a16 16 0 0 0 6 6l1.8-1.8a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.5 2.2Z" transform="translate(1 1) scale(.92)"/></svg></span><span>Nomor telepon</span><strong>+62 812-3456-7890</strong></div>
+              <div><span class="detail-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span>Email</span><strong>andi.pratama@email.com</strong></div>
+            </div>
+            <button class="text-button" id="viewProfileButton">Lihat detail profil <span>→</span></button>
+          </article>
+        </section>
+
+        <section class="lower-grid">
+          <article class="panel payment-panel">
+            <div class="section-heading">
+              <div><div class="section-kicker">PEMBAYARAN MUDAH</div><h2>Metode pembayaran</h2></div>
+              <button class="text-button small-text-button" id="seeAllMethods">Lihat semua <span>→</span></button>
+            </div>
+            <div class="payment-methods">
+              <button class="method-card selected" data-method="Virtual Account"><span class="method-logo va-logo">VA</span><span><strong>Virtual Account</strong><small>Semua bank</small></span><span class="radio"></span></button>
+              <button class="method-card" data-method="QRIS"><span class="method-logo qris-logo">▦</span><span><strong>QRIS</strong><small>Scan &amp; bayar</small></span><span class="radio"></span></button>
+              <button class="method-card" data-method="E-Wallet"><span class="method-logo wallet-logo">e<span>W</span></span><span><strong>E-Wallet</strong><small>GoPay, OVO, DANA</small></span><span class="radio"></span></button>
+              <button class="method-card" data-method="Kartu debit"><span class="method-logo card-logo"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20"/></svg></span><span><strong>Kartu debit</strong><small>Visa &amp; Mastercard</small></span><span class="radio"></span></button>
+            </div>
+            <div class="payment-info"><span class="info-icon">i</span><span>Pilih metode pembayaran saat Anda melanjutkan pembayaran. Biaya admin dapat berlaku sesuai metode.</span></div>
+          </article>
+
+          <article class="panel transaction-panel" id="riwayat">
+            <div class="section-heading">
+              <div><div class="section-kicker">AKTIVITAS TERBARU</div><h2>Riwayat transaksi</h2></div>
+              <button class="more-button" id="viewHistoryButton" aria-label="Lihat semua riwayat">•••</button>
+            </div>
+            <div class="transaction-list" id="transactionList">
+              <div class="transaction-row"><span class="transaction-icon paid"><svg viewBox="0 0 24 24"><path d="M5 4h14v16l-3.5-2L12 20l-3.5-2L5 20V4Z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="transaction-copy"><strong>Tagihan Internet</strong><small>November 2026 · 12 Nov 2026</small></span><span class="transaction-total"><strong>Rp 385.000</strong><small class="paid-text">Berhasil</small></span><button class="receipt-button" data-receipt="November 2026" aria-label="Unduh bukti bayar November">↓</button></div>
+              <div class="transaction-row"><span class="transaction-icon paid"><svg viewBox="0 0 24 24"><path d="M5 4h14v16l-3.5-2L12 20l-3.5-2L5 20V4Z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="transaction-copy"><strong>Tagihan Internet</strong><small>Oktober 2026 · 14 Okt 2026</small></span><span class="transaction-total"><strong>Rp 385.000</strong><small class="paid-text">Berhasil</small></span><button class="receipt-button" data-receipt="Oktober 2026" aria-label="Unduh bukti bayar Oktober">↓</button></div>
+              <div class="transaction-row"><span class="transaction-icon paid"><svg viewBox="0 0 24 24"><path d="M5 4h14v16l-3.5-2L12 20l-3.5-2L5 20V4Z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="transaction-copy"><strong>Tagihan Internet</strong><small>September 2026 · 13 Sep 2026</small></span><span class="transaction-total"><strong>Rp 385.000</strong><small class="paid-text">Berhasil</small></span><button class="receipt-button" data-receipt="September 2026" aria-label="Unduh bukti bayar September">↓</button></div>
+            </div>
+            <button class="full-history-button" id="fullHistoryButton">Lihat semua transaksi <span>→</span></button>
+          </article>
+        </section>
+
+        <section class="support-banner" id="bantuan">
+          <div class="support-illustration"><span class="support-circle"></span><span class="support-headset"><svg viewBox="0 0 48 48"><path d="M8 25v-3a16 16 0 0 1 32 0v3"/><path d="M8 24h4a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-1a3 3 0 0 1-3-3v-8M40 24h-4a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h1a3 3 0 0 0 3-3v-8M33 39c-2 2-5 3-9 3"/></svg></span></div>
+          <div class="support-copy"><span class="section-kicker">KAMI SIAP MEMBANTU</span><h2>Ada yang bisa kami bantu?</h2><p>Temukan jawaban atau berbicara langsung dengan tim layanan pelanggan kami.</p></div>
+          <div class="support-actions"><a class="support-link" href="https://wa.me/628001234567" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 9.5c.5 2 2 3.5 4 4l1-1 2 .8v1a1 1 0 0 1-1 1c-4-.4-7.2-3.6-7.6-7.6a1 1 0 0 1 1-1h1l.8 2-1.2.8Z"/></svg> WhatsApp kami</a><a class="support-faq" href="mailto:bantuan@nusanet.id">Pusat bantuan <span>→</span></a></div>
+        </section>
+        <footer class="page-footer"><span>© 2025 NusaNet Indonesia. Demo antarmuka — data pelanggan dan transaksi adalah contoh.</span><span><a href="#bantuan">Syarat &amp; Ketentuan</a><a href="#bantuan">Kebijakan Privasi</a></span></footer>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="paymentModal" aria-hidden="true">
+    <section class="modal payment-modal" role="dialog" aria-modal="true" aria-labelledby="paymentModalTitle">
+      <button class="modal-close" data-close aria-label="Tutup">×</button>
+      <div class="modal-icon"><svg viewBox="0 0 24 24"><path d="M4 8.5A12 12 0 0 1 20 8.5M7 12a7.5 7.5 0 0 1 10 0M10 15.5a3 3 0 0 1 4 0M12 19h.01"/></svg></div>
+      <div class="section-kicker">SELESAIKAN PEMBAYARAN</div><h2 id="paymentModalTitle">Bayar tagihan internet</h2><p class="modal-intro">Periksa detail pembayaran dan pilih cara bayar yang paling nyaman.</p>
+      <div class="checkout-summary"><span>Total pembayaran</span><strong>Rp 385.000</strong><small>Invoice NN/INV/2026/12/08421 · Desember 2026</small></div>
+      <label class="form-label" for="checkoutMethod">Metode pembayaran</label>
+      <select id="checkoutMethod" class="form-control"><option>Virtual Account</option><option>QRIS</option><option>E-Wallet</option><option>Kartu debit</option></select>
+      <div class="instruction-box" id="instructionBox"><strong>Instruksi pembayaran</strong><ol><li>Pilih bank yang ingin Anda gunakan.</li><li>Salin nomor Virtual Account yang ditampilkan.</li><li>Selesaikan pembayaran sebelum batas waktu.</li></ol><div class="va-number">8808 2026 0842 100 <button id="copyVa">Salin</button></div></div>
+      <label class="form-label" for="proofUpload">Unggah bukti pembayaran <span class="optional">(opsional)</span></label>
+      <label class="upload-box" for="proofUpload"><span class="upload-icon"><svg viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></span><span id="uploadLabel"><strong>Pilih file bukti bayar</strong><small>PNG, JPG atau PDF · Maks 5 MB</small></span></label>
+      <input type="file" id="proofUpload" accept=".png,.jpg,.jpeg,.pdf,image/png,image/jpeg,application/pdf" hidden>
+      <button class="primary-button modal-submit" id="confirmPaymentButton">Saya sudah membayar <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+      <p class="modal-footnote">Pembayaran Anda akan diverifikasi secara otomatis. Jangan bagikan kode pembayaran kepada siapa pun.</p>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <section class="modal login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" data-close aria-label="Tutup">×</button>
+      <div class="modal-icon"><svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg></div>
+      <div class="section-kicker">AKUN NUSANET</div><h2 id="loginTitle">Masuk ke akun Anda</h2><p class="modal-intro">Kelola layanan dan tagihan internet Anda dengan mudah.</p>
+      <form id="loginForm"><label class="form-label" for="loginIdentity">Email atau nomor pelanggan</label><input class="form-control" id="loginIdentity" autocomplete="username" value="andi.pratama@email.com" required><label class="form-label" for="loginPassword">Kata sandi</label><input class="form-control" type="password" id="loginPassword" autocomplete="current-password" placeholder="Masukkan kata sandi" required><button class="primary-button modal-submit">Masuk <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></form>
+      <p class="modal-footnote">Demo tampilan: masukkan informasi akun Anda untuk melanjutkan.</p>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="profileModal" aria-hidden="true">
+    <section class="modal profile-modal" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+      <button class="modal-close" data-close aria-label="Tutup">×</button>
+      <div class="section-kicker">PROFIL PELANGGAN</div><h2 id="profileTitle">Identitas pelanggan</h2><p class="modal-intro">Informasi akun layanan internet Anda.</p>
+      <div class="profile-modal-info"><div><span>Nama lengkap</span><strong>Andi Pratama</strong></div><div><span>ID pelanggan</span><strong>NN-2023-08421</strong></div><div><span>Alamat instalasi</span><strong>Jl. Melati Indah No. 28, Bandung</strong></div><div><span>Nomor telepon</span><strong>+62 812-3456-7890</strong></div><div><span>Email</span><strong>andi.pratama@email.com</strong></div><div><span>Paket berlangganan</span><strong>Nusa Fiber 100 · 100 Mbps</strong></div></div>
+      <button class="secondary-button" data-close>Tutup</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
